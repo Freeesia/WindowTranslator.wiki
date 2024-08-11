@@ -1,0 +1,1 @@
+このWikiでは、WindowTranslator に関する細かい機能や設定ついて説明します。
