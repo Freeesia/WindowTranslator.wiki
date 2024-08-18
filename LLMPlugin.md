@@ -5,7 +5,7 @@ OpenAIと互換のあるREST APIを提供するサービスを利用できます
 
 ## 設定
 
-![Settings](https://github.com/user-attachments/assets/85fcf28d-b11f-4a65-8cbb-f62a33257888)  
+![image](https://github.com/user-attachments/assets/9ad9bd3c-421a-447a-acc2-84fae32004d5)  
 設定ダイアログのLLMOptionsタブにパラメータを設定します。
 
 パラメータの設定を行うと自動的に文字認識の補正が動作します。  
@@ -13,8 +13,9 @@ OpenAIと互換のあるREST APIを提供するサービスを利用できます
 
 |パラメータ名|説明|
 |:-:|:-|
+|IsEnabledCorrect|補正処理を利用する場合はチェックします|
 |Model|利用するLLMサービスのモデル名を指定します|
 |ApiKey|利用するLLMサービスのAPIキーを指定します|
 |EndPoiont|OpenAI以外のサービスを利用する場合はサービスのURLを指定します|
-|CorrectSample|認識補正の例を指定します。<br>`"Plau" -> "Play"`のような記述をすることで補正の精度が向上します|
-|TranslateSample|翻訳の例を指定します。<br>`"Text Blip Sounds" -> "文字送り効果音"`のような記述をすることで補正の精度が向上します|
+|CorrectSample|認識補正の例を指定します。<br>`\|Plau\|Play\|`のような記述をすることで補正の精度が向上します|
+|TranslateSample|翻訳の例を指定します。<br>`\|Text Blip Sounds\|文字送り効果音\|`のような記述をすることで補正の精度が向上します|
