@@ -1,2 +1,17 @@
 このWikiでは、WindowTranslator に関する細かい機能や設定ついて説明します。
 
+## 翻訳
+
+|プラグイン|説明|
+|:-:|:-|
+|DeepLTranslatePlugin|[DeepL](https://www.deepl.com)を利用して翻訳を行います|
+|[LLMPlugin](./LLMPlugin)|OpenAI互換のAPIを利用して翻訳を行います|
+
+## 認識補正
+
+OCRによって認識された文字は認識ミスがあり得るため、単語や文章の前後関係から文字を補正します。
+
+|プラグイン|説明|
+|:-:|:-|
+|[LLMPlugin](./LLMPlugin)|OpenAI互換のAPIを利用して補正を行います|
+|[GoogleAIPlugin](./GoogleAIPlugin)|Google AIを利用して補正を行います|
