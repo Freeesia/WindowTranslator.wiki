@@ -18,4 +18,4 @@ Google AIを利用して、文字認識の補正を行います。
 
 ## APIキーの取得
 
-[Google AI StudioのAPIキー取得ページ](https://aistudio.google.com/app/apikey)からAPIキーを作成します
+[Google AI StudioのAPIキーページ](https://aistudio.google.com/app/apikey)からAPIキーを作成します
