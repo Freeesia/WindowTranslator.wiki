@@ -1,5 +1,5 @@
 Google AIを利用して、文字認識の補正を行います。  
-(Vertex AIではなくGoogleAIに対応しています。Vertex AIはOpenAI互換のAPIが存在するので、[LLMPlugin](./LLMPlugin)を利用してください)
+(Vertex AIではなくGoogle AIに対応しています。Vertex AIはOpenAI互換のAPIが存在するので、[LLMPlugin](./LLMPlugin)を利用してください)
 
 ## 設定
 
