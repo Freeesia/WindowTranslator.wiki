@@ -15,3 +15,9 @@ OCRによって認識された文字は認識ミスがあり得るため、単�
 |:-:|:-|
 |[LLMPlugin](./LLMPlugin)|OpenAI互換のAPIを利用して補正を行います|
 |[GoogleAIPlugin](./GoogleAIPlugin)|Google AIを利用して補正を行います|
+
+## ショートカットキー
+
+|キー|説明|
+|:-:|:-|
+|`Win + Alt + O`|オーバーレイ表示モードでキーを押している間、オーバーレイを非表示にします|
