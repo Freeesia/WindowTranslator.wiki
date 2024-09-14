@@ -3,7 +3,7 @@ Fields of Mistria専用の処理として、ゲーム内に含まれている翻
 
 ## 設定
 
-<img width="442" alt="image" src="https://github.com/user-attachments/assets/e6e66799-20ac-46a3-b0a2-a1675d16afe1">
+![image](https://github.com/user-attachments/assets/e6e66799-20ac-46a3-b0a2-a1675d16afe1)
 
 設定ダイアログの「Fields of Mistria専用」タブにパラメータを設定します。
 
@@ -13,3 +13,8 @@ Fields of Mistria専用の処理として、ゲーム内に含まれている翻
 |プレイヤー名|ゲーム内で設定しているプレイヤー名を指定します|
 |農場名|ゲーム内で設定している農場名を指定します|
 |特定できないテキストを除外|ゲーム内の英語のテキストを特定できない場合は誤認識として除外します|
+
+## 補足
+
+* GoogleAIプラグインを翻訳で利用することで、よりキャラクターの性格に沿った口調で翻訳が可能です
+* GoogleAI/LLMプラグインによる認識補正は不要です
