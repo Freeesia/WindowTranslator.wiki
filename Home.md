@@ -6,6 +6,7 @@
 |:-:|:-|
 |DeepLTranslatePlugin|[DeepL](https://www.deepl.com)を利用して翻訳を行います|
 |[LLMPlugin](./LLMPlugin)|OpenAI互換のAPIを利用して翻訳を行います|
+|[GoogleAIPlugin](./GoogleAIPlugin)|Google AIを利用して翻訳を行います|
 
 ## 認識補正
 
