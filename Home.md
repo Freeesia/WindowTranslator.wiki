@@ -15,7 +15,7 @@ OCRによって認識された文字は認識ミスがあり得るため、単�
 |プラグイン|説明|
 |:-:|:-|
 |[LLMPlugin](./LLMPlugin)|OpenAI互換のAPIを利用して補正を行います|
-|[GoogleAIPlugin](./GoogleAIPlugin)|Google AIを利用して補正を行います|
+|[GoogleAIPlugin](./GoogleAIPlugin)|[Google AI](https://aistudio.google.com)を利用して補正を行います|
 
 ## ショートカットキー
 
