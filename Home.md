@@ -31,6 +31,7 @@ OCRによって認識された文字は認識ミスがあり得るため、単�
 ## 特定のゲーム用の設定
 
 * [Fields of Mistria](./Fields-of-Mistria)
+* [Mirage Noir (Demo)](./Mirage-Noir-(Demo))
 
 ## トラブルシューティング
 
