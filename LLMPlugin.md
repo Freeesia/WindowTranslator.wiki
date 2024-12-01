@@ -5,7 +5,8 @@ OpenAIと互換のあるREST APIを提供するサービスを利用できます
 
 ## 設定
 
-![image](https://github.com/user-attachments/assets/9ad9bd3c-421a-447a-acc2-84fae32004d5)  
+![image](https://github.com/user-attachments/assets/500cae14-3d90-4e84-8c0c-f8b0515e6ae8)
+
 設定ダイアログのLLMOptionsタブにパラメータを設定します。
 
 パラメータの設定を行うと自動的に文字認識の補正が動作します。  
