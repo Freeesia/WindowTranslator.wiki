@@ -28,7 +28,8 @@ Google Apps Sctiptのスクリプトで利用可能な翻訳機能を用いて�
 ![デプロイ](https://github.com/user-attachments/assets/25384977-e597-407d-9872-0324e1e440da)
 
 「種類の選択」で「ウェブアプリ」を選択し、画像のようにオプションを設定します。  
-(「説明」には自由に説明を入力可能です)
+(「説明」には自由に説明を入力可能です)  
+「デプロイ」を選択することでスクリプトが利用可能になります。
 ![新しいデプロイ](https://github.com/user-attachments/assets/6bb4225b-459c-4b31-a19f-1408726f668e)
 
 画面に表示された「デプロイID」をコピーし、WindowTranslatorの設定に入力してください。
