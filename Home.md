@@ -8,6 +8,7 @@
 |[LLM](./LLMPlugin)|OpenAI互換のAPIを利用して翻訳を行います|
 |[GoogleAI](./GoogleAIPlugin)|[Google AI](https://aistudio.google.com)を利用して翻訳を行います|
 |[Google翻訳](./GoogleAppsSctiptPlugin)|[Google Apps Script](https://script.google.com/)を利用してGoogle翻訳を行います|
+|Bergamot|[Bergamot Translator](https://browser.mt/)を利用して翻訳を行います|
 
 ## 認識補正
 
